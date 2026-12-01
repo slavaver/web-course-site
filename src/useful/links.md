@@ -8,9 +8,23 @@ date: "2022-09-21"
 
 _Автор: Верещагин Владислав_
 
-## СДО Московского Политеха
+## Advent Calendars
 
-[Курс в LMS "Основы веб-технологий"](https://online.mospolytech.ru/course/view.php?id=10704)
+### Актуальные
+
+- https://adventofcode.com/
+- https://www.htmhell.dev/adventcalendar/
+- https://calendar.perfplanet.com/2026/
+- https://www.freelock.com/advent/2026
+- https://www.ruthmalan.com/Advent/2026/Day1.html
+
+### Можно пройти за прошлые года
+
+- https://adventjs.dev/
+- https://www.adventofts.com/
+- https://www.manuelsanchezdev.com/advent-2025
+- https://www.adventofcss.com/
+- https://cssadventcalendar.dev/
 
 ## Дорожная карта Frontend
 
@@ -29,9 +43,9 @@ https://roadmap.sh/frontend
 
 - [Валидатор](https://validator.w3.org/)
 - [html дерево](https://yoksel.github.io/html-tree/)
-- [Can I Include](https://caninclude.glitch.me/)
 - [Can I Use](https://caniuse.com/)
-- [Google Fonts Helper](https://google-webfonts-helper.herokuapp.com/fonts)
+- [Can I Include](https://caninclude.glitch.me/)
+- [Google Fonts Helper](https://gwfh.mranftl.com/fonts)
 
 ## Обучение
 
@@ -93,8 +107,9 @@ https://roadmap.sh/frontend
 
 ## Опросы
 
-- https://stateofcss.com/en-us/
+- https://stateofhtml.com/en-US
 - https://stateofjs.com/en-us/
+- https://stateofcss.com/en-us/
 - https://almanac.httparchive.org/ru/
 - https://risingstars.js.org/
 
