@@ -1,7 +1,7 @@
 ---
 title: "Полезные ссылки"
 description: "Подборки ссылок на полезные материалы, ресурсы, людей, опросы."
-date: "2022-09-21"
+date: "2026-12-03"
 ---
 
 # Подборка ссылок
@@ -12,9 +12,10 @@ _Автор: Верещагин Владислав_
 
 ### Актуальные
 
-- https://adventofcode.com/
-- https://www.htmhell.dev/adventcalendar/
-- https://calendar.perfplanet.com/2026/
+- **Advent of Code** традиционные декабрьские задачи по алгоритмам и программированию - https://adventofcode.com/2026/
+- **HTMHell** особенности HTML, неочевидные ошибки в вёрстке и практические советы - https://www.htmhell.dev/adventcalendar/
+- **Accessibility Advent Calendar** каждый день новый материал о доступности интерфейсов - https://www.makethingsaccessible.com/adventcalendars/2026/
+- **Web Performance Calendar** статьи об оптимизации и производительности веб-приложений - https://calendar.perfplanet.com/2026/
 - https://www.freelock.com/advent/2026
 - https://www.ruthmalan.com/Advent/2026/Day1.html
 
@@ -33,8 +34,8 @@ https://roadmap.sh/frontend
 ## Сайты по веб-разработке
 
 - [Документация для разработчиков на человеческом языке](https://doka.guide/)
-- [HTML Академия](https://htmlacademy.ru/)
 - [MDN](https://developer.mozilla.org/ru/)
+- [HTML Академия](https://htmlacademy.ru/)
 - [Smashing Magazine](https://www.smashingmagazine.com/)
 - [CSS Tricks](https://css-tricks.com/)
 - [Документация whatwg](https://html.spec.whatwg.org/dev/)
@@ -60,36 +61,38 @@ https://roadmap.sh/frontend
 ## Инструменты
 
 - [VS Code](https://code.visualstudio.com/)
+- [Zed](https://zed.dev/)
 - [GIT](https://git-scm.com/)
+- [GitComet](https://gitcomet.dev/)
 
 ## YouTube
 
 ### Веб-разработка
 
+- [Kevin Powell](https://www.youtube.com/@KevinPowell)
+- [Google Chrome Developers](https://www.youtube.com/@ChromeDevs)
+- [Web Dev Simplified](https://www.youtube.com/@WebDevSimplified)
 - [Вадим Макеев](https://www.youtube.com/@pepelsbey)
 - [Фронтенд от Yandex](https://www.youtube.com/@YandexforFrontend)
-- [Kevin Powell](https://www.youtube.com/@KevinPowell)
 - [Julia Miocene](https://www.youtube.com/@julia_miocene)
-- [Theo - t3.gg](https://www.youtube.com/@t3dotgg)
-- [James Q Quick](https://www.youtube.com/@JamesQQuick)
-- [Developed by Ed](https://www.youtube.com/@developedbyed)
-- [Web Dev Simplified](https://www.youtube.com/@WebDevSimplified)
-- [Google Chrome Developers](https://www.youtube.com/@ChromeDevs)
 
 ### Разработка
 
-- [Listen IT](https://www.youtube.com/@ListenIT_channel)
+- [Awesome](https://www.youtube.com/@awesome-coding)
 - [Fireship](https://www.youtube.com/@Fireship)
-- [CodeAesthetic](https://www.youtube.com/@CodeAesthetic)
+- [Listen IT](https://www.youtube.com/@ListenIT_channel)
+- [Developed by Ed](https://www.youtube.com/@developedbyed)
+- [James Q Quick](https://www.youtube.com/@JamesQQuick)
 
 ## Подкасты
 
 - [Веб-стандарты](https://web-standards.ru/)
-- [Про код](https://procode.mave.digital/)
-- [Инклюзивный ананас](https://inclusivepineapple.github.io/)
-- [The CSS Podcast](https://thecsspodcast.libsyn.com/)
 - [Syntax.](https://syntax.fm/)
+- [HTML All The Things](https://www.htmlallthethings.com/)
+- [Igalia Chats](https://www.igalia.com/chats/)
+- [ShopTalk](https://shoptalkshow.com/)
 - [devtools.fm](https://www.devtools.fm/)
+- [Инклюзивный ананас](https://inclusivepineapple.github.io/)
 - [The F-Word](https://f-word.dev/)
 
 ## Люди
