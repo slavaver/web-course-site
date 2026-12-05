@@ -1,5 +1,5 @@
 ---
-number: "3"
+number: "4"
 title: "Задачи на типы"
 type: "practice"
 ---
