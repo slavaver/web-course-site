@@ -1,7 +1,7 @@
 ---
 title: "Полезные ссылки"
 description: "Подборки ссылок на полезные материалы, ресурсы, людей, опросы."
-date: "2026-12-03"
+date: "2026-12-08"
 ---
 
 # Подборка ссылок
@@ -16,6 +16,7 @@ _Автор: Верещагин Владислав_
 - **HTMHell** особенности HTML, неочевидные ошибки в вёрстке и практические советы - https://www.htmhell.dev/adventcalendar/
 - **Accessibility Advent Calendar** каждый день новый материал о доступности интерфейсов - https://www.makethingsaccessible.com/adventcalendars/2026/
 - **Web Performance Calendar** статьи об оптимизации и производительности веб-приложений - https://calendar.perfplanet.com/2026/
+- Другой **Accessibility Advent Calendar** - https://www.24a11y.com/
 - https://www.freelock.com/advent/2026
 - https://www.ruthmalan.com/Advent/2026/Day1.html
 
